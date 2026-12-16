@@ -19,6 +19,232 @@ export const sampleContent = false;
 
 export const blogEntries: BlogEntry[] = [
 {
+  "id": "e4a7c91",
+  "date": "2026-12-16",
+  "title": "i think ai agents are going to run our lives",
+  "slug": "i-think-ai-agents-are-going-to-run-our-lives",
+  "excerpt": "My thoughts on personal AI agents, proactive assistants, and bringing AI into our everyday routines.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "The thought of AI agents running our lives can induce a lot of emotions. It can induce fear. The idea of an entity that isn't even alive, sold to us by a big tech company, does sound scary. It can also induce hope. Maybe having something like AI help with daily tasks frees up your schedule so you can spend more time doing what you like."
+    },
+    {
+      "type": "paragraph",
+      "text": "I am unsure how I feel about it, but I wholeheartedly believe it will happen. Whether it is in the near future or the distant future, I think AI agents are going to fundamentally change how we go about our daily lives, and I have a lot of thoughts about this."
+    },
+    {
+      "type": "heading",
+      "text": "how we interact with ai",
+      "bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "The value proposition of generative AI, in the form it was originally released to us, was limited. Something that can summarize and generate text is only so helpful. The insanely rapid development that has taken place over the last four years has pushed AI from an in-chat text helper to an agent that can write code, call tools, and automate daily tasks, all by typing a sentence."
+    },
+    {
+      "type": "paragraph",
+      "text": "However, I think part of what has made AI significantly more valuable has less to do with the intelligence of the underlying models and more to do with how we are able to interact with them."
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest example in the industry right now is software development. An AI agent that can write code directly in your codebase based on your instructions is significantly more helpful than a chatbox that gives you code to copy and paste."
+    },
+    {
+      "type": "paragraph",
+      "text": "Even if the underlying model was exactly the same in both scenarios, the value provided by the agent would be significantly greater."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you are reading this, you are probably in the tech space, so this doesn't need much explaining. It's just intuitive at this point. What I find interesting, though, is how much of this advancement has been driven by engineering around the models themselves. Giving models access to tools, relevant context, and the environments in which we already operate has fundamentally changed their value proposition."
+    },
+    {
+      "type": "paragraph",
+      "text": "That being said, the software industry example only helps a subset of people in a very specific setting: their work."
+    },
+    {
+      "type": "paragraph",
+      "text": "I think the true value of AI agents becomes unlocked when we apply this same concept to our daily lives."
+    },
+    {
+      "type": "paragraph",
+      "text": "Most of us are starting to see the value of personal AI when we use ChatGPT to do something like recommend a good recipe based on the ingredients we have. But think about the number of steps involved in that interaction."
+    },
+    {
+      "type": "paragraph",
+      "text": "I have to realize that I need help, open ChatGPT, provide it with the relevant context, read its response, and then act upon that response myself."
+    },
+    {
+      "type": "paragraph",
+      "text": "That is still incredibly helpful, but I think there is a lot of room for improvement in how we interact with AI, regardless of how intelligent the models themselves get."
+    },
+    {
+      "type": "heading",
+      "text": "personal ai agents",
+      "bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "The most prominent example I can think of right now is Meta Muse. It gives us an early look at what personal AI agents can look like, and in my opinion, it does so in an incredibly clean way."
+    },
+    {
+      "type": "paragraph",
+      "text": "Using the app feels effortless and similar to the traditional chatbot experience, but the value of its ability to connect to your apps and act on your behalf is difficult to fully comprehend."
+    },
+    {
+      "type": "paragraph",
+      "text": "You have your more obvious tasks, like connecting your email and calendar, keeping track of upcoming events, identifying emails you need to look at, drafting responses, and more. But when you start getting creative, you realize you could point an agent at a pair of sneakers you've been watching for a long time and really want to buy, and have it alert you when they go on sale."
+    },
+    {
+      "type": "paragraph",
+      "text": "It's a relatively trivial example, but think about how many little things like this we keep track of in our heads. Things we want to buy, emails we need to respond to, appointments we need to schedule, or things we need to remember to do in a couple of weeks."
+    },
+    {
+      "type": "paragraph",
+      "text": "Individually, these tasks don't take up a significant amount of our time. Collectively, though, they require a lot of our attention."
+    },
+    {
+      "type": "paragraph",
+      "text": "I think an interesting value proposition of personal AI is its ability to give us some of that attention back."
+    },
+    {
+      "type": "paragraph",
+      "text": "However, for the average person, the use cases of something like Meta Muse may not be completely clear. It can easily come off as just another chatbot like ChatGPT. The user still needs to understand what the agent is capable of and actively think about how they can use it."
+    },
+    {
+      "type": "heading",
+      "text": "meeting people where they are",
+      "bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "That is why DoorDash's concept is one of my favorites."
+    },
+    {
+      "type": "paragraph",
+      "text": "DoorDash recently released a text bot in beta. It allows users to text the bot through iMessage or SMS and order directly from the platform that way."
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, a user could type:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Get me a nutritious Asian dinner for under $20."
+    },
+    {
+      "type": "paragraph",
+      "text": "The agent would be able to take that natural language request and handle the process of finding and ordering food accordingly."
+    },
+    {
+      "type": "paragraph",
+      "text": "What I especially like about this application is that it allows users to access this functionality through a medium they already use every day, like iMessage."
+    },
+    {
+      "type": "paragraph",
+      "text": "The user doesn't need to learn how to use an AI agent. They already know how to text someone."
+    },
+    {
+      "type": "paragraph",
+      "text": "I think there is something very interesting about that distinction. A lot of companies are trying to create new applications that people will integrate into their daily routines. DoorDash, in this example, is integrating itself into a routine that already exists."
+    },
+    {
+      "type": "paragraph",
+      "text": "We are seeing something very similar happening in the software industry. Companies are bringing agents and MCP integrations directly into developers' workspaces, whether that is their CLI or IDE. Developers don't have to fundamentally change how they work to make use of these technologies."
+    },
+    {
+      "type": "paragraph",
+      "text": "I think there is a huge opportunity to do the same for everyday consumers, and that some of the most valuable consumer AI applications may not even feel like AI applications."
+    },
+    {
+      "type": "heading",
+      "text": "from reactive to proactive",
+      "bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Something else I find interesting about personal AI agents is the possibility of making them proactive rather than reactive."
+    },
+    {
+      "type": "paragraph",
+      "text": "Most of our interactions with technology today are initiated by us. If I want to know how much money I've spent today, I open my banking app. If I want to know whether those sneakers are on sale, I check the retailer's website. If I want to see whether someone has responded to an important email, I check my inbox."
+    },
+    {
+      "type": "paragraph",
+      "text": "Even with something like ChatGPT, I have to initiate an interaction."
+    },
+    {
+      "type": "paragraph",
+      "text": "What if I didn't have to?"
+    },
+    {
+      "type": "paragraph",
+      "text": "I think there are three increasingly valuable ways in which we can interact with AI:"
+    },
+    {
+      "type": "orderedList",
+      "items": [
+        "I ask AI for information, and it tells me what to do.",
+        "I ask AI to do something, and it does it for me.",
+        "AI has enough context about me and my intentions to know when something requires my attention, without me having to ask."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "I think that third point is particularly interesting because it starts to resemble how a human personal assistant would operate."
+    },
+    {
+      "type": "paragraph",
+      "text": "Of course, there is a question of how much autonomy we are comfortable giving these systems. I am significantly more comfortable with an agent independently monitoring sneaker prices than I am with one independently making financial decisions on my behalf."
+    },
+    {
+      "type": "paragraph",
+      "text": "I don't necessarily think an AI agent needs to be able to make every decision for me to provide value, though. There is a lot of value in simply knowing when to bring something to my attention and giving me enough context to make a decision myself."
+    },
+    {
+      "type": "paragraph",
+      "text": "Figuring out when an agent should act, when it should ask, and when it should leave the user alone is an engineering and product problem that I find particularly interesting."
+    },
+    {
+      "type": "heading",
+      "text": "building balance",
+      "bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Following this philosophy, I am pursuing the creation of Balance for my senior design project."
+    },
+    {
+      "type": "paragraph",
+      "text": "Balance is a personal finance agent that users can access either through our iOS app or iMessage. It connects to users' bank accounts and helps them keep track of their spending more effortlessly."
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, if a user has a daily budget of $20 and buys an $8 coffee, Balance could text them and let them know that they've already spent 40% of their daily budget."
+    },
+    {
+      "type": "paragraph",
+      "text": "The functionality itself is relatively simple. There are already plenty of budgeting applications that can tell you how much of your budget you have spent. However, I think the way that information is delivered to the user makes a significant difference."
+    },
+    {
+      "type": "paragraph",
+      "text": "With a traditional budgeting application, the user has to develop a habit of checking the app. And realistically, the people who would benefit the most from consistently checking a budgeting app might also be the people who struggle the most to develop that habit."
+    },
+    {
+      "type": "paragraph",
+      "text": "With Balance, the idea is that the user can go about their day normally, and when something relevant to their finances happens, Balance can bring it to their attention in a medium that they already use."
+    },
+    {
+      "type": "paragraph",
+      "text": "The user shouldn't have to constantly think about Balance for Balance to provide value."
+    },
+    {
+      "type": "paragraph",
+      "text": "I think that is a philosophy that extends far beyond personal finance, and one that I want to continue exploring. As much as I am interested in the development of increasingly intelligent AI models, I am equally interested in what we can engineer around them to make that intelligence genuinely useful to people in their everyday lives."
+    }
+  ]
+},
+{
   "id": "d9f4a21",
   "date": "2026-11-21",
   "title": "a deep dive into lingo’s architecture and vercel fluid compute",
